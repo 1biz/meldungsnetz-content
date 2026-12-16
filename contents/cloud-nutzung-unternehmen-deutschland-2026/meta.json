@@ -1,0 +1,18 @@
+{
+  "title": "Cloud-Dienste im Betrieb: Nutzung sagt noch nichts über Kontrolle",
+  "category": "Technologie & Unternehmen",
+  "description": "Cloud-Angebote sind für Unternehmen ein zentraler Baustein der Digitalisierung. Für die betriebliche Entscheidung zählen neben Kosten und Skalierbarkeit auch Datenzugriff, Sicherheit, Vertragsbedingungen und Ausstiegsmöglichkeiten.",
+  "publishedAt": "2026-12-16T10:02:13Z",
+  "draft": false,
+  "sources": [
+    {
+      "title": "Destatis: Nutzung von Cloud Computing nach Beschäftigtengrößenklassen 2026",
+      "url": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/Tabellen/iktu-06-cloud-computing.html?view=main%5BPrint%5D"
+    },
+    {
+      "title": "BSI: Sichere Nutzung von Cloud-Diensten",
+      "url": "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/Broschueren/Sichere_Nutzung_Cloud_Dienste.pdf?__blob=publicationFile&v=1"
+    }
+  ],
+  "readingTime": 3
+}
