@@ -1,0 +1,18 @@
+{
+  "title": "Antibiotikaresistenzen: Ein globales Gesundheitsproblem",
+  "category": "Umwelt & Wissenschaft",
+  "description": "WHO und ECDC erläutern Entstehung und Bedeutung resistenter Erreger.",
+  "publishedAt": "2026-12-16T01:54:51Z",
+  "draft": false,
+  "sources": [
+    {
+      "title": "WHO: Antimikrobielle Resistenz",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+    },
+    {
+      "title": "ECDC: Antimikrobielle Resistenz",
+      "url": "https://www.ecdc.europa.eu/en/antimicrobial-resistance"
+    }
+  ],
+  "readingTime": 1
+}

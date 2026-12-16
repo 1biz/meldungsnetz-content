@@ -1,0 +1,18 @@
+{
+  "title": "Wie Leitzinsen auf Preise und Kredite wirken",
+  "category": "Wirtschaft",
+  "description": "Ein Erklärstück zur Geldpolitik des Eurosystems und den Kanälen von Zinsentscheidungen.",
+  "publishedAt": "2026-12-16T01:54:51Z",
+  "draft": false,
+  "sources": [
+    {
+      "title": "Deutsche Bundesbank: Geldpolitik",
+      "url": "https://www.bundesbank.de/de/aufgaben/geldpolitik/geldpolitik-602054"
+    },
+    {
+      "title": "EZB: Geldpolitik erklärt",
+      "url": "https://www.ecb.europa.eu/mopo/intro/html/index.en.html"
+    }
+  ],
+  "readingTime": 1
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Warum ein Marathon genau 42,195 Kilometer lang ist",
+  "category": "Sport",
+  "description": "Die standardisierte Distanz und die Rolle internationaler Leichtathletikregeln.",
+  "publishedAt": "2026-12-16T01:54:51Z",
+  "draft": false,
+  "sources": [
+    {
+      "title": "World Athletics: Marathon",
+      "url": "https://worldathletics.org/disciplines/road-running/marathon"
+    },
+    {
+      "title": "World Athletics: Regelwerk",
+      "url": "https://worldathletics.org/about-iaaf/documents/book-of-rules"
+    }
+  ],
+  "readingTime": 1
+}

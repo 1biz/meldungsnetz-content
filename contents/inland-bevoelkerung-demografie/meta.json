@@ -1,0 +1,18 @@
+{
+  "title": "Bevölkerungszahlen richtig lesen: Bestand, Geburten und Wanderung",
+  "category": "Inland",
+  "description": "Warum Bevölkerungsentwicklung von Geburten, Sterbefällen und Wanderungen abhängt.",
+  "publishedAt": "2026-12-16T01:54:51Z",
+  "draft": false,
+  "sources": [
+    {
+      "title": "Destatis: Bevölkerungsstand",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/_inhalt.html"
+    },
+    {
+      "title": "Destatis: Geburten",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Geburten/_inhalt.html"
+    }
+  ],
+  "readingTime": 1
+}

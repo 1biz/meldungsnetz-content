@@ -1,0 +1,18 @@
+{
+  "title": "Phishing erkennen: Warum Mehr-Faktor-Schutz wichtig bleibt",
+  "category": "Digitales",
+  "description": "BSI-Empfehlungen zu verdächtigen Nachrichten, Zugangsdaten und zusätzlichen Anmeldeschritten.",
+  "publishedAt": "2026-12-16T01:54:51Z",
+  "draft": false,
+  "sources": [
+    {
+      "title": "Jahresrückblick zum digitalen Verbraucherschutz – BSI",
+      "url": "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/DVS-Berichte/dvs-jahresrueckblick_2024.pdf?__blob=publicationFile&v=5#page=19"
+    },
+    {
+      "title": "Anforderungen an sichere Authentisierung – BSI",
+      "url": "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/TechnischeRichtlinien/TR03107/TR-03107-1_Anforderungen.pdf?__blob=publicationFile&v=4#page=35"
+    }
+  ],
+  "readingTime": 1
+}

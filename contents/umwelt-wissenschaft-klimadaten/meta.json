@@ -1,0 +1,18 @@
+{
+  "title": "Klimadaten verstehen: Wetter ist nicht gleich Klima",
+  "category": "Umwelt & Wissenschaft",
+  "description": "Langfristige Beobachtungen helfen, Trends von kurzfristigen Schwankungen zu unterscheiden.",
+  "publishedAt": "2026-12-16T01:54:51Z",
+  "draft": false,
+  "sources": [
+    {
+      "title": "Was wir heute übers Klima wissen – DWD und Partner",
+      "url": "https://www.dwd.de/DE/klimaumwelt/aktuelle_meldungen/210609/basisfakten-zum-klimawandel_dkk.pdf?__blob=publicationFile&v=2"
+    },
+    {
+      "title": "IPCC: Synthesebericht AR6",
+      "url": "https://www.ipcc.ch/report/ar6/syr/"
+    }
+  ],
+  "readingTime": 1
+}
