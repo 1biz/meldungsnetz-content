@@ -1,0 +1,32 @@
+{
+  "title": "Drei Prognosen, drei Tempi: Wie stark trägt der Aufschwung 2027?",
+  "category": "Wirtschaft",
+  "description": "Bundesbank, ifo und DIW sehen für Deutschlands Wirtschaft unterschiedliche Wachstumsraten. Die Abweichungen zeigen, wie unsicher die Erholung bleibt.",
+  "publishedAt": "2026-12-21T18:48:26Z",
+  "draft": false,
+  "hideSources": true,
+  "sources": [
+    {
+      "title": "Deutsche Bundesbank: Deutschland-Prognose der Bundesbank – Deutsche Wirtschaft im Aufschwung",
+      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294"
+    },
+    {
+      "title": "ifo Institut: ifo Konjunkturprognose Winter 2026",
+      "url": "https://www.ifo.de/fakten/2026-12-14/ifo-konjunkturprognose-winter-2026-erholung-der-deutschen-wirtschaft-noch-auf-schmalem-fundament"
+    },
+    {
+      "title": "DIW Berlin: Konjunkturprognose Winter 2026",
+      "url": "https://www.diw.de/de/diw_01.c.1028232.de/konjunkturprognose_winter_2026.html"
+    },
+    {
+      "title": "Wikimedia Commons: Reichstag Berlin.jpg (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Reichstag_Berlin.jpg"
+    }
+  ],
+  "readingTime": 4,
+  "featuredImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Reichstag_Berlin.jpg?width=1280",
+  "featuredImageAlt": "Das Reichstagsgebäude in Berlin, Sitz des Deutschen Bundestags.",
+  "featuredImageCaption": "Reichstagsgebäude in Berlin als Symbolbild; Foto: Jürgen Federau, Wikimedia Commons, CC0 1.0.",
+  "featuredImageSource": "https://commons.wikimedia.org/wiki/File:Reichstag_Berlin.jpg",
+  "featuredImageLicense": "CC0 1.0 Universal Public Domain Dedication"
+}
