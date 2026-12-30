@@ -1,0 +1,32 @@
+{
+  "title": "Cell Broadcast und NINA: So ergänzen sich Warnungen aufs Handy",
+  "category": "Digitales",
+  "description": "Cell Broadcast erreicht kompatible Handys direkt, die Warn-App NINA liefert mehr Kontext. Was die Kanäle können, wo ihre Grenzen liegen und wie sie zusammenwirken.",
+  "publishedAt": "2026-12-30T07:00:00Z",
+  "draft": false,
+  "hideSources": true,
+  "sources": [
+    {
+      "title": "BBK: Cell Broadcast – Funktionsweise, Voraussetzungen und Grenzen",
+      "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html"
+    },
+    {
+      "title": "BBK: Warn-App NINA – Funktionen, Meldungen und Zuständigkeiten",
+      "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warn-App-NINA/warn-app-nina_node.html"
+    },
+    {
+      "title": "Bundesnetzagentur: Technische Richtlinie für öffentliche Warnmeldungen über Mobilfunknetze",
+      "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2022/20220223_CellBroadcast.html?nn=659906"
+    },
+    {
+      "title": "Wikimedia Commons: Warntag Cell broadcast (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Warntag_Cell_broadcast.png"
+    }
+  ],
+  "readingTime": 4,
+  "featuredImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Warntag_Cell_broadcast.png?width=1280",
+  "featuredImageAlt": "Smartphone mit einer Cell-Broadcast-Testwarnung beim bundesweiten Warntag 2022.",
+  "featuredImageCaption": "Cell-Broadcast-Testwarnung auf einem iPhone beim Warntag am 8. Dezember 2022. Foto: Shisma, Wikimedia Commons, CC0 1.0.",
+  "featuredImageSource": "https://commons.wikimedia.org/wiki/File:Warntag_Cell_broadcast.png",
+  "featuredImageLicense": "CC0 1.0 Universal Public Domain Dedication"
+}
